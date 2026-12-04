@@ -1,0 +1,18 @@
+{
+  "name": "atividade-banda",
+  "version": "1.0.0",
+  "description": "",
+  "main": "servidor.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npm run dev",
+    "dev": "node --watch servidor.js"
+  },
+  "keywords": [],
+  "author": "Beatriz",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
